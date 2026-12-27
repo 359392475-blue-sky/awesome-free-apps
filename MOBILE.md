@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [鸡蛋科学 (Egg Science)](https://lowpower.me/egg-science/) - Free boiled egg timer for iPhone with 7 doneness levels and 41 egg recipes that can be read offline, with no sign-up required. 🍎
 
 ## Text Editors
 
